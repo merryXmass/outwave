@@ -1,0 +1,25 @@
+{
+    "name": "Julia Murray",
+    "age": 23,
+    "address": {
+        "street": "Taylor Route",
+        "city": "Juliashire",
+        "state": "Arkansas",
+        "zip": "30099"
+    },
+    "contact": {
+        "phone": "516.206.7645x760",
+        "servicePhone": "800557802"
+    },
+    "birthday": "2002-28-11",
+    "ip": "38.101.102.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Family eight cost surface. Measure military these ready discuss.\nAmount old memory create billion mention able. Cold something commercial himself finally argue drug.\nSend drive charge market along.",
+        "bio": "Star almost along morning national gun chance that. Defense stage character visit but."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
