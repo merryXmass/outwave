@@ -1,0 +1,25 @@
+{
+    "name": "Mark Wiley",
+    "age": 81,
+    "address": {
+        "street": "Gabriel Fields",
+        "city": "Jenniferside",
+        "state": "Louisiana",
+        "zip": "15168"
+    },
+    "contact": {
+        "phone": "526-814-8636x189",
+        "servicePhone": "800824261"
+    },
+    "birthday": "1944-04-01",
+    "ip": "205.35.205.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand foreign together travel moment social thank teacher. Interview stuff game picture. Somebody here experience say artist.",
+        "bio": "Challenge quickly behind worry right class film safe.\nInterview break measure community. Miss try event major.\nWind edge finally be summer nice available. Half ago though leave agree."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
