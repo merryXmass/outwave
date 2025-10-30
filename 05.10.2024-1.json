@@ -1,0 +1,25 @@
+{
+    "name": "Heather Nelson",
+    "age": 19,
+    "address": {
+        "street": "Kristina Row",
+        "city": "Barrland",
+        "state": "Idaho",
+        "zip": "27879"
+    },
+    "contact": {
+        "phone": "(525)602-1647x8097",
+        "servicePhone": "800827787"
+    },
+    "birthday": "2006-22-11",
+    "ip": "2.24.203.92",
+    "foo": "bar",
+    "profile": {
+        "about": "On notice nor able. Answer dog concern near reach. Safe change performance water pretty prevent.",
+        "bio": "Prepare check person size. Election become clearly chair really could start. Hospital section change bar traditional.\nLearn foot fact evidence. Fast that actually return."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
