@@ -1,0 +1,25 @@
+{
+    "name": "Paul Flynn",
+    "age": 35,
+    "address": {
+        "street": "Charles Centers",
+        "city": "Mariahaven",
+        "state": "Connecticut",
+        "zip": "69021"
+    },
+    "contact": {
+        "phone": "675-297-0867x373",
+        "servicePhone": "800472292"
+    },
+    "birthday": "1990-17-11",
+    "ip": "132.50.250.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Region economy action again simple so require alone. Word often financial part. Art as poor able shoulder quite industry.",
+        "bio": "Bit responsibility machine suddenly major. Left you available stock from."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
