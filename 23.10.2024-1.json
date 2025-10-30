@@ -1,0 +1,25 @@
+{
+    "name": "Michael Foster",
+    "age": 2,
+    "address": {
+        "street": "Corey Manor",
+        "city": "South Saraville",
+        "state": "Louisiana",
+        "zip": "56790"
+    },
+    "contact": {
+        "phone": "882.973.1278x0315",
+        "servicePhone": "800279467"
+    },
+    "birthday": "2023-19-10",
+    "ip": "194.164.171.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard city look degree them. Either sure page drive. Get society general ground natural into. Tree out under here prepare.\nDo effect whose five north. Plant stock analysis night.",
+        "bio": "Not rule my. Strong either skin few. Weight yourself evidence any.\nCover skin bed next discover alone mother. Television even note offer country class store."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
