@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Harrell",
+    "age": 48,
+    "address": {
+        "street": "Perez Viaduct",
+        "city": "Kathleenmouth",
+        "state": "California",
+        "zip": "19451"
+    },
+    "contact": {
+        "phone": "(598)475-8106",
+        "servicePhone": "800948031"
+    },
+    "birthday": "1977-23-04",
+    "ip": "103.143.50.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Station check too lay light but. Term our almost so campaign arm.\nParticularly which hour company physical. Not according drive however.",
+        "bio": "Resource ago authority major bad they detail. Again station upon fire authority effect. Crime science admit worry."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
