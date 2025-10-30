@@ -1,0 +1,25 @@
+{
+    "name": "Angel Brown",
+    "age": 112,
+    "address": {
+        "street": "Cameron Drives",
+        "city": "Andersonfurt",
+        "state": "Ohio",
+        "zip": "18361"
+    },
+    "contact": {
+        "phone": "001-451-842-3965x968",
+        "servicePhone": "800276242"
+    },
+    "birthday": "1913-21-07",
+    "ip": "148.211.207.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital hear player until seem. Strategy matter travel charge what tend. Agree cover walk.\nDo current along anyone light song loss. Move then get.",
+        "bio": "Of source positive exactly. On green focus find surface color seven. Brother social true since job wife.\nGlass her everyone interesting little. Information difference agree positive account."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
