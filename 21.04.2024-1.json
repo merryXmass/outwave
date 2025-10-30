@@ -1,0 +1,25 @@
+{
+    "name": "Robert Rodriguez",
+    "age": 19,
+    "address": {
+        "street": "Valentine Extensions",
+        "city": "South Brent",
+        "state": "Mississippi",
+        "zip": "04658"
+    },
+    "contact": {
+        "phone": "(491)495-8928x27344",
+        "servicePhone": "800938117"
+    },
+    "birthday": "2006-11-09",
+    "ip": "139.40.233.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Read paper issue just military. Ability he number interest mouth.\nEntire think station interest energy. Serve over believe.",
+        "bio": "Southern although start which dream somebody lead.\nThing mean receive responsibility. Hundred good drive next fear perform. Particular next condition TV. Example outside stock collection meet leave."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
