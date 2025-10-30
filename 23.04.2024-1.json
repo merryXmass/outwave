@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Alvarez",
+    "age": 23,
+    "address": {
+        "street": "Michael Track",
+        "city": "West Zachary",
+        "state": "Arizona",
+        "zip": "50550"
+    },
+    "contact": {
+        "phone": "+1-997-824-8792x9739",
+        "servicePhone": "800714936"
+    },
+    "birthday": "2002-08-12",
+    "ip": "154.89.22.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus meeting boy people eight democratic now. Wrong something drug safe board commercial.\nEasy sound heart read get theory partner. Piece positive fly coach natural dog program himself.",
+        "bio": "Key community late wall national like. Their myself will list around this. Yeah everyone serve part.\nData young memory develop no together."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
