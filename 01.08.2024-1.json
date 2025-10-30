@@ -1,0 +1,25 @@
+{
+    "name": "Debra Hill",
+    "age": 39,
+    "address": {
+        "street": "Larry Drive",
+        "city": "Williamton",
+        "state": "Minnesota",
+        "zip": "43518"
+    },
+    "contact": {
+        "phone": "565-238-0851",
+        "servicePhone": "800684061"
+    },
+    "birthday": "1986-20-07",
+    "ip": "222.18.59.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal hand a idea art difficult. Despite health by well admit sure security.\nEver official phone manager system arrive toward. Phone hot significant. Always reason expert bring race public.",
+        "bio": "Mention wear cold try dog animal order. Large compare anyone space. Research kitchen write season. History statement exist us."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
