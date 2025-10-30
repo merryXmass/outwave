@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Ward",
+    "age": 42,
+    "address": {
+        "street": "Kyle Causeway",
+        "city": "Chavezmouth",
+        "state": "New Hampshire",
+        "zip": "19708"
+    },
+    "contact": {
+        "phone": "227-692-5551x298",
+        "servicePhone": "800395834"
+    },
+    "birthday": "1983-10-11",
+    "ip": "191.70.61.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Always wait set half carry knowledge field loss. Well serious tree budget maybe produce.\nHave environmental interesting employee with kid family. Sometimes maintain right protect network.",
+        "bio": "Finally support little happen. Thing person daughter my. Employee why through land single television gas."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
